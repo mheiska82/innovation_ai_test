@@ -121,4 +121,4 @@ Mentions per 10,000 words for each document separately. The counts are in bracke
 
 ## 7. Ground rules
 
-These are the same as Project 1: public sources only, with no employer data; institutions and roles, not named individuals; evidence, extracted relations and interpretation kept as separate layers; and every number traceable to its passages. Business Finland is named in several Council documents as an implementer, and the author works there. Project 2 therefore describes what the documents say about it and does not evaluate it.
+These are the same as Project 1: public sources only; institutions and roles, not named individuals; evidence, extracted relations and interpretation kept as separate layers; and every number traceable to its passages. Where the Council documents name implementing organisations, Project 2 describes what the documents say about them and does not evaluate them.

@@ -9,7 +9,7 @@ This is an AI-assisted research tool for the history of Finnish innovation polic
 1. **Research:** to trace how Finland's model of innovation-led growth changed from the 1960s to today.
 2. **Expertise and outreach:** to show, step by step and in public (YouTube and LinkedIn), how AI can be used rigorously in innovation research, with every finding traceable to its source.
 
-It is a personal side project. It uses public data only, with no Business Finland internal data or code, and it does not profile named individuals.
+It is a personal side project. It uses public data only, and it does not profile named individuals.
 
 - **Code:** [github.com/mheiska82/innovation_ai_test](https://github.com/mheiska82/innovation_ai_test)
 - **Plan:** [project plan doc](https://claude.ai/artifact/UWkWKbdpyKRT3nZfL5VuMR)
@@ -120,7 +120,7 @@ project1/1.3_continuity/             Q3: plan (not started)
 
 ## 9. Ground rules
 
-- Public sources only; no employer data.
+- Public sources only.
 - Institutions and roles, not named individuals.
 - Evidence, extracted relations and interpretations are kept as separate layers.
 - Every number can be traced to the passages it counts.

@@ -136,9 +136,9 @@ Raw counts by section; 5.1 has 514 words, 5.2 has 408 and chapter 6 has 949.
 
 These are questions about documents and institutions. None is a judgement of any organisation's performance or of any named person.
 
-## 7. Note on the author's position
+## 7. Note on scope
 
-Business Finland is named in these chapters as a main implementer. The author works at Business Finland. This analysis uses only the public report, and it describes what the text says without evaluating Business Finland's role or performance. Public outputs based on it (posts, videos) should stay descriptive. Questions Q1–Q3 are research questions for the document corpus, not commentary on the agency.
+This analysis uses only the public report, and it describes what the text says without evaluating the role or performance of any organisation it names. Questions Q1–Q3 are research questions for the document corpus, not commentary on any organisation.
 
 ## 8. Limitations
 

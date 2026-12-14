@@ -78,6 +78,6 @@ Records in the series (1975–2026):
 - **Timing is not causation.** Budgets also answer to the economy, to other priorities and to Parliament.
 - **Not an evaluation of any agency.** Only the national total is used.
 
-## Note on the author's position
+## Note on scope
 
-The author works at Business Finland, which channels a large part of state R&D funding. This analysis is a personal project on public data. It describes what governments said and budgeted, makes no recommendation on funding levels, and does not use or evaluate any agency's own data.
+This analysis is a personal project on public data. It describes what governments said and budgeted, makes no recommendation on funding levels, and does not use or evaluate any agency's own data.
